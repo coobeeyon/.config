@@ -53,7 +53,7 @@ exec --no-startup-id nm-applet
 # Policy agent
 exec --no-startup-id /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1
 # Pomodoro daemon
-exec --no-startup-id i3-gnome-pomodoro daemon
+# removed 2026-10-08 (unused, sent stale DUNST_COMMAND popups): exec --no-startup-id i3-gnome-pomodoro daemon
 # Display setup
 exec --no-startup-id test -x ~/.local/bin/setup-displays.sh && ~/.local/bin/setup-displays.sh
 
@@ -61,13 +61,13 @@ exec --no-startup-id test -x ~/.local/bin/setup-displays.sh && ~/.local/bin/setu
 set $refresh_i3status killall -SIGUSR1 i3status
 
 # Pomodoro keybindings
-bindsym $mod+p exec --no-startup-id i3-gnome-pomodoro start-stop
+# removed 2026-10-08: bindsym $mod+p exec --no-startup-id i3-gnome-pomodoro start-stop
 
 # Screenshot
-bindsym Print exec flameshot gui
-bindsym $mod+Shift+p exec --no-startup-id i3-gnome-pomodoro skip
-bindsym $mod+Ctrl+p exec --no-startup-id i3-gnome-pomodoro pause
-bindsym $mod+Ctrl+Shift+p exec --no-startup-id i3-gnome-pomodoro resume
+bindsym Print exec --no-startup-id flameshot gui --clipboard
+# removed 2026-10-08: bindsym $mod+Shift+p exec --no-startup-id i3-gnome-pomodoro skip
+# removed 2026-10-08: bindsym $mod+Ctrl+p exec --no-startup-id i3-gnome-pomodoro pause
+# removed 2026-10-08: bindsym $mod+Ctrl+Shift+p exec --no-startup-id i3-gnome-pomodoro resume
 bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10% && $refresh_i3status
 bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10% && $refresh_i3status
 bindsym F3 exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10% && $refresh_i3status
