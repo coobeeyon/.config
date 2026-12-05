@@ -1,0 +1,14 @@
+elpa/
+eln-cache/
+backups/
+autosaves/
+auto-save-list/
+desktops/
+history
+places
+places.eld
+recentf
+recentf.eld
+custom.el
+transient/
+tramp

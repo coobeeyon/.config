@@ -2,6 +2,8 @@
 !.gitignore
 !dunst
 !dunst/**
+!emacs
+!emacs/**
 !i3
 !i3/**
 !i3status

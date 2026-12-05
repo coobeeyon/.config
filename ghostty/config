@@ -1,6 +1,7 @@
 font-family = JetBrainsMono
 theme = iTerm2 Solarized Dark
 gtk-titlebar = false
+mouse-scroll-multiplier = 0.25
 
 # Make split dividers visible on light background
 split-divider-color = #d65d0e

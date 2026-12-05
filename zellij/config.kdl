@@ -272,12 +272,19 @@ plugins {
     welcome-screen location="zellij:session-manager" {
         welcome_screen true
     }
+    // Locks zellij while emacs is the focused pane, so emacs gets every Alt key.
+    // Unlocks when focus moves to anything else. Alt g still flips it by hand.
+    autolock location="file:~/.config/zellij/plugins/zellij-autolock.wasm" {
+        lock_regex "^emacs(client)?(-[0-9.]+)?$"
+        ignore_regex "^$"
+    }
 }
 
 // Plugins to load in the background when a new session starts
 // eg. "file:/path/to/my-plugin.wasm"
 // eg. "https://example.com/my-plugin.wasm"
 load_plugins {
+    autolock
 }
 web_client {
     font "monospace"
