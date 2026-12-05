@@ -165,6 +165,8 @@ keybinds clear-defaults=true {
         bind "Alt k" { MoveFocus "up"; }
         bind "Alt l" { MoveFocusOrTab "right"; }
         bind "Alt Shift p" { ToggleGroupMarking; }
+        bind "Alt u" { TogglePaneInGroup; SwitchToMode "normal"; }
+        bind "Alt Shift u" { ToggleGroupMarking; SwitchToMode "normal"; }
         bind "Alt q" { Quit; }
     }
     shared_except "locked" "move" {
