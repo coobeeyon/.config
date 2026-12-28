@@ -33,6 +33,9 @@ keybind = ctrl+enter=toggle_fullscreen
 keybind = ctrl+,=open_config
 keybind = ctrl+shift+,=reload_config
 
+# Send the standard Ctrl+underscore byte so Zellij passes it to Emacs as undo.
+keybind = ctrl+shift+-=text:\x1f
+
 # --- Unbind all other defaults ---
 keybind = ctrl+a=unbind
 keybind = ctrl+shift+a=unbind
