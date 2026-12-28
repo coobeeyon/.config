@@ -29,8 +29,9 @@ keybind = alt+f4=close_window
 keybind = ctrl+enter=toggle_fullscreen
 
 # --- Config ---
-keybind = ctrl+comma=open_config
-keybind = ctrl+shift+comma=reload_config
+# Match the comma character so the Dvorak W key passes through to Emacs.
+keybind = ctrl+,=open_config
+keybind = ctrl+shift+,=reload_config
 
 # --- Unbind all other defaults ---
 keybind = ctrl+a=unbind
