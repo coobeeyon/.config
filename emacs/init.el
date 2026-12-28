@@ -52,6 +52,12 @@
               doom-modeline-buffer-file-name-style 'relative-from-project)
   :config (doom-modeline-mode 1))
 
+;; Show a live word count in text buffers and modes derived from text-mode.
+(add-hook 'text-mode-hook
+          (lambda ()
+            (setq-local doom-modeline-enable-word-count t
+                        doom-modeline-continuous-word-count-modes (list major-mode))))
+
 ;; Start page: recent files and projects instead of an empty buffer.
 (use-package dashboard
   :init (setq dashboard-startup-banner 'logo
